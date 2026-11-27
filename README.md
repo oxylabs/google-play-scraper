@@ -4,7 +4,7 @@
 
 <p align="left">
   <a href="https://dashboard.oxylabs.io"><img src="https://img.shields.io/badge/%F0%9F%9A%80_Get_Started-FF6B35?style=for-the-badge" alt="Get started"></a>
-  <a href="https://developers.oxylabs.io/products/web-api"><img src="https://img.shields.io/badge/%F0%9F%93%9A_Documentation-4A90E2?style=for-the-badge" alt="Documentation"></a>
+  <a href="https://developers.oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=google-play-scraper&utm_campaign=banner&groupid=877"><img src="https://img.shields.io/badge/%F0%9F%93%9A_Documentation-4A90E2?style=for-the-badge" alt="Documentation"></a>
   <a href="https://dashboard.oxylabs.io"><img src="https://img.shields.io/badge/%F0%9F%93%8A_Dashboard-2EA44F?style=for-the-badge" alt="Dashboard"></a>
   <a href="https://discord.gg/Pds3gBmKMH"><img src="https://img.shields.io/badge/%F0%9F%92%AC_Discord-5865F2?style=for-the-badge" alt="Discord"></a>
   <a href="https://www.youtube.com/@oxylabs"><img src="https://img.shields.io/badge/%E2%96%B6%EF%B8%8F_YouTube-FF0000?style=for-the-badge" alt="YouTube"></a>
@@ -109,8 +109,8 @@ any public Google Play page you have provided.
 The following examples demonstrate how you can get Google Play results
 in HTML format. To begin, you need to send the request to the API using
 the
-[<u>Push-Pull</u>](https://developers.oxylabs.io/products/web-scraper-api/integration-methods/push-pull)
-method (or [other methods](https://developers.oxylabs.io/products/web-scraper-api/integration-methods)):
+[<u>Push-Pull</u>](https://developers.oxylabs.io/products/web-scraper-api/integration-methods/push-pull?utm_source=github&utm_medium=referral&utm_content=google-play-scraper&groupid=877)
+method (or [other methods](https://developers.oxylabs.io/products/web-scraper-api/integration-methods?utm_source=github&utm_medium=referral&utm_content=google-play-scraper&groupid=877)):
 
 ```python
 import requests
@@ -158,7 +158,7 @@ pprint(response.json())
 ```
 
 Visit our
-[<u>documentation</u>](https://developers.oxylabs.io/api-targets/search-engines/google/url)
+[<u>documentation</u>](https://developers.oxylabs.io/api-targets/search-engines/google/url?utm_source=github&utm_medium=referral&utm_content=google-play-scraper&groupid=877)
 for more information.
 
 ### Output example
@@ -180,7 +180,7 @@ The response will be in JSON format, containing HTML content and details about t
   ]
 }
 ```
-To get parsed results, use the free [Custom Parser](https://developers.oxylabs.io/products/web-scraper-api/features/custom-parser) feature. Check out this in-depth [Custom Parser tutorial](https://github.com/oxylabs/custom-parser-instructions) to learn how to use it.
+To get parsed results, use the free [Custom Parser](https://developers.oxylabs.io/products/web-scraper-api/features/custom-parser?utm_source=github&utm_medium=referral&utm_content=google-play-scraper&groupid=877) feature. Check out this in-depth [Custom Parser tutorial](https://github.com/oxylabs/custom-parser-instructions) to learn how to use it.
 
 You can also request Markdown output by using `"markdown: true"` flag to get an easy-to-read result format for various workloads and AI tools.
 
