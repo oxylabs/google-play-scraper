@@ -10,7 +10,7 @@
   <a href="https://www.youtube.com/@oxylabs"><img src="https://img.shields.io/badge/%E2%96%B6%EF%B8%8F_YouTube-FF0000?style=for-the-badge" alt="YouTube"></a>
 </p>
 
-This tutorial will show you how to gather public data from the Google Play store, including data points like title, price, version number, download rates, reviews, and more. In this repository, you can find a free Google Play scraper tool, designed for smaller-scale scraping tasks. If you want to increase your scraping scale, the second part of this guide will show you how to utilize a far more effective Oxylabs' [Scraper API](https://oxylabs.io/products/scraper-api?utm_source=github&utm_medium=referral&utm_content=google-play-scraper&groupid=877). It comes with a **free trial**, which you can claim by registering a free account on the [dashboard](https://dashboard.oxylabs.io/).
+This tutorial will show you how to gather public data from the Google Play store, including data points like title, price, version number, download rates, reviews, and more. In this repository, you can find a free Google Play scraper tool, designed for smaller-scale scraping tasks. If you want to increase your scraping scale, the second part of this guide will show you how to utilize a far more effective Oxylabs' [Scraper API](https://oxylabs.io/products/scraper-api?utm_source=github&utm_medium=referral&utm_content=google-play-scraper&groupid=877). To evaluate our products before purchasing, you may request a free trial by submitting an inquiry. Free trials are subject to approval and involve no upfront commitment.
 
 - [Free Google Play Scraper](#free-google-play-scraper)
   * [Prerequisites](#prerequisites)
@@ -98,7 +98,7 @@ In case the code doesn't work or your project is of bigger scale, please refer t
 
 ## Scrape Google Play data with Oxylabs Scraper API
 
-After purchasing access to the API or claiming your free trial, you'll have to use your API credentials for authentication.
+Once you have access to the API, you'll have to use your API credentials for authentication.
 
 You can retrieve Google Play results by providing your target URLs and
 forming a `payload` with job parameters. [Scraper API](https://oxylabs.io/products/scraper-api?utm_source=github&utm_medium=referral&utm_content=google-play-scraper&groupid=877) will return the **HTML** of
