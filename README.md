@@ -22,6 +22,25 @@ This tutorial will show you how to gather public data from the Google Play store
 - [Scrape Google Play data with Oxylabs Scraper API](#scrape-google-play-data-with-oxylabs-scraper-api)
   * [Python code example](#python-code-example)
   * [Output example](#output-example)
+- [What does a Google Play scraper do?](#what-does-a-google-play-scraper-do)
+- [Practical use cases](#practical-use-cases)
+- [Why choose Oxylabs?](#why-choose-oxylabs)
+- [FAQ](#faq)
+- [Learn more](#learn-more)
+- [Contacts](#contacts)
+
+## What does a Google Play scraper do?
+
+A Google Play scraper collects publicly available data from the Google Play Store so you don't copy
+it by hand. Point it at a category or a search keyword and it returns structured app data: title,
+developer, price, rating, number of reviews, version, install count and the app's URL.
+
+Two ways to do it are covered here:
+
+- **Free Google Play scraper:** the Python tool in this repository, which saves app data from a
+  category or search term to a CSV file. Best for small, one-off jobs.
+- **Oxylabs Scraper API:** a managed service that handles proxy rotation, retries and parsing, and
+  returns Google Play data in real time at scale.
 
 ## Free Google Play Scraper
 
@@ -190,3 +209,64 @@ chat or [<u>email</u>](mailto:support@oxylabs.io) if you need
 assistance.
 
 Read More Google Scraping Related Repositories: [Google Sheets for Basic Web Scraping](https://github.com/oxylabs/web-scraping-google-sheets), [How To Scrape Google Jobs](https://github.com/oxylabs/how-to-scrape-google-jobs), [Google News Scrpaer](https://github.com/oxylabs/google-news-scraper), [How to Scrape Google Scholar](https://github.com/oxylabs/how-to-scrape-google-scholar), [How to Scrape Google Flights with Python](https://github.com/oxylabs/how-to-scrape-google-flights), [How To Scrape Google Images](https://github.com/oxylabs/how-to-scrape-google-images), [Scrape Google Search Results](https://github.com/oxylabs/scrape-google-python), [Scrape Google Trends](https://github.com/oxylabs/how-to-scrape-google-trends)
+
+## Practical use cases
+
+| Use case | What you collect |
+| --- | --- |
+| App Store Optimization (ASO) | Titles, descriptions and keyword placement across competing apps |
+| Competitor tracking | A rival's rating, review count, version history and release cadence |
+| Rating and review monitoring | Score changes after a release, and which categories they move in |
+| Market research | The top apps per category and country, and how the ranking shifts |
+| Pricing and monetization research | Paid app prices and in-app purchase tiers in a given market |
+| App data for AI training | Structured app metadata collected at scale for datasets |
+
+## Why choose Oxylabs?
+
+- **Any country:** get localized Google Play rankings, prices and availability with proxies in 195 countries.
+- **Built-in proxy management:** a 177M+ rotating proxy pool across 195 countries, so you don't manage IPs yourself.
+- **Access handled for you:** CAPTCHA handling, JavaScript rendering and AI-driven fingerprinting are included.
+- **Structured output on demand:** results as clean JSON, HTML or Markdown, instead of parsing raw pages yourself.
+- **Pay for results, not attempts:** you are charged for successfully delivered results — see [pricing](https://oxylabs.io/products/web-api/scrape/pricing?utm_source=github&utm_medium=referral&utm_content=google-play-scraper&groupid=877).
+- **Support around the clock:** 24/7 support, trusted by 15,000+ clients globally.
+
+## FAQ
+
+### Is it legal to scrape Google Play?
+
+Scraping publicly available data is generally allowed, but the answer depends on your jurisdiction,
+the data you collect and how you use it. Respect Google's terms, avoid personal data and get legal
+advice for your specific project.
+
+### What data can I get from the Google Play Store?
+
+Public app data: title, developer, price, rating, review count, install count, version, category
+and the app URL. The free tool in this repository returns the core fields; the Scraper API returns
+the page's full structured output.
+
+### Should I use the free scraper or the Scraper API?
+
+Use the free tool for a single category or search term and small volumes. Use the API when you need
+many countries, large volumes or dependable access without maintaining proxies.
+
+### Can I scrape Google Play for a specific country?
+
+Yes. Set `geo_location` in the API payload, and app prices, availability and rankings come back as
+a user in that country sees them.
+
+### Why does my scraper get blocked or return empty pages?
+
+Google Play rate-limits repeated requests from one IP and renders parts of the page with
+JavaScript. The API rotates IPs, renders the page and retries for you.
+
+## Learn more
+
+- [Oxylabs Web API documentation](https://developers.oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=google-play-scraper&groupid=877) — parameters, endpoints and request samples.
+- [Web API pricing](https://oxylabs.io/products/web-api/scrape/pricing?utm_source=github&utm_medium=referral&utm_content=google-play-scraper&groupid=877)
+- [All Oxylabs integrations](https://oxylabs.io/resources/integrations?utm_source=github&utm_medium=referral&utm_content=google-play-scraper&groupid=877)
+
+Other Google scraping repositories: [Google News Scraper](https://github.com/oxylabs/google-news-scraper), [Scrape Google Search Results](https://github.com/oxylabs/scrape-google-python), [How To Scrape Google Jobs](https://github.com/oxylabs/how-to-scrape-google-jobs), [How to Scrape Google Trends](https://github.com/oxylabs/how-to-scrape-google-trends), [How to Scrape Google Scholar](https://github.com/oxylabs/how-to-scrape-google-scholar), [How To Scrape Google Images](https://github.com/oxylabs/how-to-scrape-google-images), [How to Scrape Google Flights](https://github.com/oxylabs/how-to-scrape-google-flights)
+
+## Contacts
+
+If you have questions or need support, reach out at [support@oxylabs.io](mailto:support@oxylabs.io), through live chat on the [Oxylabs Dashboard](https://dashboard.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=google-play-scraper&groupid=877), or join our [Discord community](https://discord.gg/Pds3gBmKMH). You can also watch on [YouTube](https://www.youtube.com/@oxylabs) and follow Oxylabs on [GitHub](https://github.com/oxylabs). For enterprise inquiries, contact your dedicated account manager.
